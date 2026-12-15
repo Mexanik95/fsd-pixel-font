@@ -1,7 +1,7 @@
 # FSD Pixel
 
 A bold pixel display font from the main menu of **F.S.D. - Facility Security Division**, an s&box game.
-Latin, digits, punctuation and full Russian Cyrillic (including Ё and Й).
+Latin, digits, punctuation and full Russian Cyrillic (including Ё and Й) plus Ukrainian І and Ї.
 
 ![FSD Pixel preview](images/preview.png)
 
@@ -14,7 +14,7 @@ Get `FSDPixel-Regular.ttf` from [Releases](../../releases) or from the [`fonts/`
 ![All glyphs](images/charset.png)
 
 - Latin A–Z, digits 0–9, ASCII punctuation and symbols
-- Russian Cyrillic А–Я, Ё, Й
+- Russian Cyrillic А–Я, Ё, Й and Ukrainian І, Ї
 - `« » – — … ° №`
 - **Caps only:** lowercase letters are drawn as capitals.
 
@@ -57,6 +57,6 @@ Free to use, modify and embed, including in commercial projects. The font may no
 # FSD Pixel (по-русски)
 
 Жирный пиксельный шрифт из главного меню игры **F.S.D. - Facility Security Division** (s&box).
-Латиница, цифры, знаки и полная кириллица (с Ё и Й). Только заглавные: строчные рисуются заглавными.
+Латиница, цифры, знаки и полная кириллица (с Ё и Й), плюс украинские І и Ї. Только заглавные: строчные рисуются заглавными.
 Чётче всего на кеглях, кратных 16 px. Лицензия - SIL OFL 1.1: можно бесплатно использовать в любых
 проектах, в том числе коммерческих, менять и встраивать; нельзя продавать сам шрифт отдельно.
