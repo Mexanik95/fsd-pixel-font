@@ -1,9 +1,18 @@
 # FSD Pixel
 
 A bold pixel display font from the main menu of **F.S.D. - Facility Security Division**, an s&box game.
-Latin, digits, punctuation and full Russian Cyrillic (including Ё and Й) plus Ukrainian І and Ї.
+Latin, digits, punctuation and full Russian Cyrillic (including Ё and Й) plus Ukrainian Є, І, Ї and Ґ.
 
 ![FSD Pixel preview](images/preview.png)
+
+## Where it comes from
+
+FSD Pixel is the main interface font of **[F.S.D. - Facility Security Division](https://steamcommunity.com/sharedfiles/filedetails/?id=3828647690)**,
+a game made in s&box. It started as the lettering on the buttons of the game's main menu (PLAY SOLO, SETTINGS, CREDITS…):
+those letters were turned into a full font, and the missing glyphs - digits, punctuation and Cyrillic - were drawn in the same style.
+Now the whole in-game UI uses it: menus, the helmet visor HUD, the PDA and dialogues.
+
+Play the game: https://steamcommunity.com/sharedfiles/filedetails/?id=3828647690
 
 ## Download
 
@@ -14,7 +23,7 @@ Get `FSDPixel-Regular.ttf` from [Releases](../../releases) or from the [`fonts/`
 ![All glyphs](images/charset.png)
 
 - Latin A–Z, digits 0–9, ASCII punctuation and symbols
-- Russian Cyrillic А–Я, Ё, Й and Ukrainian І, Ї
+- Russian Cyrillic А–Я, Ё, Й and Ukrainian Є, І, Ї, Ґ
 - `« » – — … ° №`
 - **Caps only:** lowercase letters are drawn as capitals.
 
@@ -56,7 +65,8 @@ Free to use, modify and embed, including in commercial projects. The font may no
 
 # FSD Pixel (по-русски)
 
-Жирный пиксельный шрифт из главного меню игры **F.S.D. - Facility Security Division** (s&box).
-Латиница, цифры, знаки и полная кириллица (с Ё и Й), плюс украинские І и Ї. Только заглавные: строчные рисуются заглавными.
+Жирный пиксельный шрифт из главного меню игры **[F.S.D. - Facility Security Division](https://steamcommunity.com/sharedfiles/filedetails/?id=3828647690)** (s&box).
+Вырос из надписей на кнопках главного меню; теперь это основной шрифт всего интерфейса игры: меню, визор шлема, КПК, диалоги.
+Латиница, цифры, знаки и полная кириллица (с Ё и Й), плюс украинские Є, І, Ї и Ґ. Только заглавные: строчные рисуются заглавными.
 Чётче всего на кеглях, кратных 16 px. Лицензия - SIL OFL 1.1: можно бесплатно использовать в любых
 проектах, в том числе коммерческих, менять и встраивать; нельзя продавать сам шрифт отдельно.
